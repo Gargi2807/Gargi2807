@@ -1,46 +1,52 @@
-<div align="center">
-  <img src="./header.svg" width="100%" alt="Gargi Barman Animated Header" />
-</div>
+<svg width="850" height="190" viewBox="0 0 850 190" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#1e1b4b;#0f172a" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#312e81">
+        <animate attributeName="stop-color" values="#312e81;#4c1d95;#312e81" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#1e3a8a;#0f172a" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+  </defs>
 
-<br/>
+  <!-- Animated Gradient Background -->
+  <rect width="850" height="190" rx="14" fill="url(#bgGrad)" />
 
-```json
-{
-  "name": "Gargi Barman",
-  "role": "M.Tech Computer Science & Engineering ",
-  "focus": ["Full-Stack Engineering", "Machine Learning & NLP", "UI/UX Design"],
-  "currently": "Building end-to-end applications & researching model reliability",
-  "location": "India"
-}
-```
+  <!-- Subtle Floating Orbs -->
+  <circle cx="90" cy="45" r="45" fill="#6366f1" opacity="0.15">
+    <animate attributeName="cy" values="45;60;45" dur="5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="760" cy="145" r="60" fill="#38bdf8" opacity="0.12">
+    <animate attributeName="cy" values="145;125;145" dur="6s" repeatCount="indefinite" />
+  </circle>
 
----
+  <!-- Main Name & Title -->
+  <text x="425" y="75" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="1">
+    Gargi Barman
+  </text>
+  <text x="425" y="108" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#c7d2fe">
+    M.Tech Computer Science &amp; Engineering @ VIT
+  </text>
 
-### ⚡ Engineering & Research Matrix
+  <!-- Role 1 -->
+  <text x="425" y="148" text-anchor="middle" font-family="Consolas, Monaco, monospace" font-size="15" font-weight="600" fill="#38bdf8" opacity="0">
+    &gt; Full-Stack Web &amp; Mobile Developer_
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.28;0.33;1" dur="9s" repeatCount="indefinite" />
+  </text>
 
-| Pillar | Core Stack & Methods | What I Build |
-| :--- | :--- | :--- |
-| **Frontend & UI/UX** | `React` `React Native` `Vite` `Tailwind CSS` `Figma` | Responsive web interfaces, cross-platform mobile apps, and intuitive user flows |
-| **Backend & Data** | `Node.js` `Express` `FastAPI` `Streamlit` `MongoDB` `PostgreSQL` | RESTful APIs, real-time workflows, and scalable data pipelines |
-| **ML & NLP** | `Python` `PyTorch` `Scikit-learn` `SBERT` `TF-IDF` | Text similarity engines, RAG pipelines, and calibrated predictive models |
-| **Workflow** | `Git` `GitHub` `Android Studio` `Postman` `TypeScript` `SQL` | Clean, tested, production-ready codebases |
+  <!-- Role 2 -->
+  <text x="425" y="148" text-anchor="middle" font-family="Consolas, Monaco, monospace" font-size="15" font-weight="600" fill="#38bdf8" opacity="0">
+    &gt; Machine Learning &amp; NLP Researcher_
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.38;0.61;0.66;1" dur="9s" repeatCount="indefinite" />
+  </text>
 
----
-
-### 🔬 Published & Upcoming Research
-
-> **📄 DineLine: A Comprehensive Digital Queue Management System for Modern Restaurant Operations**  
-> *International Journal of Computer Sciences and Engineering (IJCSE)* • Vol. 14, No. 2, pp. 1–8 • Feb 2026  
-> **Authors:** **G. Barman**, N. Verma, G. Shahi, M. Haris • **DOI:** `10.26438/ijcse.v14i2.7264`  
-> Engineered a multilingual, real-time restaurant queue system combining WhatsApp Business API, a PERN stack, and a RAG framework.
-
-> **📊 Confidence Calibration Study** *(Scopus-Indexed • In Publishing Phase)*  
-> Investigating probability calibration, uncertainty estimation, and reliability analysis in machine learning systems.
-
----
-
-### 📡 Connect & Verify
-
-* **LinkedIn:** `https://linkedin.com`
-* **ORCID:** `https://orcid.org`
-* **Email:** `gargibarman03@gmail.com`
+  <!-- Role 3 -->
+  <text x="425" y="148" text-anchor="middle" font-family="Consolas, Monaco, monospace" font-size="15" font-weight="600" fill="#38bdf8" opacity="0">
+    &gt; UI/UX Designer &amp; System Architect_
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.71;0.95;1" dur="9s" repeatCount="indefinite" />
+  </text>
+</svg>
