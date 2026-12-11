@@ -1,78 +1,43 @@
-# 👋 Hi there, I'm Gargi!
+whoami → Gargi Barman
 
-![Profile views](https://komarev.com/ghpvc/?username=Gargi2807&color=blue)
-- 👋 Hi, I’m @Gargi2807
-- 👀 Interested in UI/UX designing as well as development
-- 🌱 DSA in Java
-- Currently learning MERN
-- 💞️ I’m looking to collaborate on web dev projects.
-- 📫 How to reach me :https://www.linkedin.com/in/gargi-barman-626788279?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
-- 📫:gargibarman03@gmail.com
-- 😄 Pronouns: She/Her
----
+"Bridging intelligent ML/NLP systems with scalable full-stack engineering and thoughtful UI/UX."
+json
+{
+  "name": "Gargi Barman",
+  "role": "M.Tech CSE Student ",
+  "focus": ["Full-Stack Engineering", "Machine Learning & NLP", "UI/UX Design"],
+  "currently": "Building end-to-end applications & researching model reliability",
+  "location": "India"
+}
+Use code with caution.
 
-## When I code, I rely on
+⚡ Engineering & Research Matrix
 
 
-## My GitHub contributions summary
+Pillar	Core Stack & Methods	What I Build
+Frontend & UI/UX
+	React, React Native, Vite, Tailwind CSS, Figma	Responsive web interfaces, cross-platform mobile apps, and intuitive user flows
+Backend & Data
+	Node.js, Express, FastAPI, Streamlit, MongoDB, PostgreSQL	RESTful APIs, real-time workflows, and scalable data pipelines
+ML & NLP
+	Python, PyTorch, Scikit-learn, SBERT, TF-IDF	Text similarity engines, RAG pipelines, and calibrated predictive models
+Workflow
+	Git, GitHub, Android Studio, Postman, TypeScript, SQL	Clean, tested, production-ready codebases
 
-![GitHub Contribution Stats](https://github-readme-streak-stats.herokuapp.com/?user=Gargi2807)
 
-![Gargi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gargi2807&show_icons=true&hide_title=true)
-## 🌐 Socials:
+🔬 Published & Upcoming Research
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_gargi_0710)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gargi-barman-626788279/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gargibarman03@gmail.com)
+📄 DineLine: A Comprehensive Digital Queue Management System for Modern Restaurant Operations
+International Journal of Computer Sciences and Engineering (IJCSE) • Vol. 14, No. 2, pp. 1–8 • Feb 2026
+Authors: G. Barman, N. Verma, G. Shahi, M. Haris • DOI: 10.26438/ijcse.v14i2.7264
+Engineered a multilingual, real-time restaurant queue system combining WhatsApp Business API, a PERN stack, and a RAG framework.
+📊 Confidence Calibration Study (Scopus-Indexed • In Publishing Phase)
+Investigating probability calibration, uncertainty estimation, and reliability analysis in machine learning systems.
 
----
+📡 Connect & Verify
 
-## 💻 Tech Stack:
-
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JAVA](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![JAVASCRIPT](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PYTHON](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TAILWINDCSS](https://img.shields.io/badge/TAILWINDCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![MONGODB](https://img.shields.io/badge/MONGODB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MYSQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![REACT](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![EXPRESS.JS](https://img.shields.io/badge/EXPRESS.JS-404D59?style=for-the-badge)
-![NODE.JS](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![FIGMA](https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![CANVA](https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-
----
-
-## 📊 GitHub Stats:
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gargi2807&show_icons=true&theme=react&border_radius=10" width="400" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gargi2807&theme=react&border_radius=10" width="400" />
-</p>
-
----
-
-## 🎨 Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gargi2807&layout=compact&theme=react&border_radius=10" width="400" />
-</p>
-
-<table align="center" style="background:#2d203d; border-radius: 10px; padding: 20px; width: 400px;">
-  <tr>
-    <td><span style="color:#f7df1e;">●</span> JavaScript 43.27%</td>
-    <td><span style="color:#ed8b00;">●</span> Java 40.17%</td>
-  </tr>
-  <tr>
-    <td><span style="color:#563d7c;">●</span> CSS 14.70%</td>
-    <td><span style="color:#00599c;">●</span> C 1.13%</td>
-  </tr>
-  <tr>
-    <td><span style="color:#e34f26;">●</span> HTML 0.73%</td>
-    <td></td>
-  </tr>
-</table>
-
+text
+LinkedIn  →  linkedin.com/in/gargi-barman-626788279
+ORCID     →  0009-0007-9770-917X
+Email     →  gargibarman03@gmail.com
+Use code with caution.
