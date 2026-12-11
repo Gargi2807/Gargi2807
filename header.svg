@@ -1,0 +1,60 @@
+<svg width="850" height="190" viewBox="0 0 850 190" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#1e1b4b;#0f172a" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#312e81">
+        <animate attributeName="stop-color" values="#312e81;#4c1d95;#312e81" dur="8s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#0f172a">
+        <animate attributeName="stop-color" values="#0f172a;#1e3a8a;#0f172a" dur="8s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <style>
+      .name {
+        font: 700 38px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        fill: #ffffff;
+        letter-spacing: 1px;
+      }
+      .sub {
+        font: 500 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        fill: #c7d2fe;
+      }
+      .role {
+        font: 600 15px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        fill: #38bdf8;
+        opacity: 0;
+      }
+      .r1 { animation: cycle 9s infinite 0s; }
+      .r2 { animation: cycle 9s infinite 3s; }
+      .r3 { animation: cycle 9s infinite 6s; }
+
+      @keyframes cycle {
+        0%, 5%   { opacity: 0; transform: translateY(6px); }
+        10%, 28% { opacity: 1; transform: translateY(0px); }
+        33%, 100%{ opacity: 0; transform: translateY(-6px); }
+      }
+    </style>
+  </defs>
+
+  <rect width="850" height="190" rx="14" fill="url(#bgGrad)" />
+
+  <!-- Subtle animated floating accent circles -->
+  <circle cx="90" cy="45" r="45" fill="#6366f1" opacity="0.15">
+    <animate attributeName="cy" values="45;60;45" dur="5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="760" cy="145" r="60" fill="#38bdf8" opacity="0.12">
+    <animate attributeName="cy" values="145;125;145" dur="6s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Main Text -->
+  <text x="425" y="75" text-anchor="middle" class="name">Gargi Barman</text>
+  <text x="425" y="108" text-anchor="middle" class="sub">M.Tech Computer Science &amp; Engineering @ VIT</text>
+
+  <!-- Animated Cycling Roles -->
+  <text x="425" y="148" text-anchor="middle" class="role r1">&gt; Full-Stack Web &amp; Mobile Developer_</text>
+  <text x="425" y="148" text-anchor="middle" class="role r2">&gt; Machine Learning &amp; NLP Researcher_</text>
+  <text x="425" y="148" text-anchor="middle" class="role r3">&gt; UI/UX Designer &amp; System Architect_</text>
+</svg>
