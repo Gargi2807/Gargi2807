@@ -51,7 +51,7 @@
 
   <!-- Main Text -->
   <text x="425" y="75" text-anchor="middle" class="name">Gargi Barman</text>
-  <text x="425" y="108" text-anchor="middle" class="sub">M.Tech Computer Science &amp; Engineering @ VIT</text>
+  <text x="425" y="108" text-anchor="middle" class="sub">M.Tech Computer Science &amp; Engineering</text>
 
   <!-- Animated Cycling Roles -->
   <text x="425" y="148" text-anchor="middle" class="role r1">&gt; Full-Stack Web &amp; Mobile Developer_</text>
