@@ -1,43 +1,33 @@
-whoami → Gargi Barman
+✨ Gargi Barman
 
-"Bridging intelligent ML/NLP systems with scalable full-stack engineering and thoughtful UI/UX."
-json
-{
-  "name": "Gargi Barman",
-  "role": "M.Tech CSE Student ",
-  "focus": ["Full-Stack Engineering", "Machine Learning & NLP", "UI/UX Design"],
-  "currently": "Building end-to-end applications & researching model reliability",
-  "location": "India"
-}
-Use code with caution.
+M.Tech Computer Science & Engineering 
+Full-Stack Developer • ML & NLP Researcher • UI/UX Designer
 
-⚡ Engineering & Research Matrix
+🧩 At a Glance
 
 
-Pillar	Core Stack & Methods	What I Build
-Frontend & UI/UX
-	React, React Native, Vite, Tailwind CSS, Figma	Responsive web interfaces, cross-platform mobile apps, and intuitive user flows
-Backend & Data
-	Node.js, Express, FastAPI, Streamlit, MongoDB, PostgreSQL	RESTful APIs, real-time workflows, and scalable data pipelines
-ML & NLP
-	Python, PyTorch, Scikit-learn, SBERT, TF-IDF	Text similarity engines, RAG pipelines, and calibrated predictive models
-Workflow
-	Git, GitHub, Android Studio, Postman, TypeScript, SQL	Clean, tested, production-ready codebases
+💻 What I Do	🧠 What I Research	🎨 How I Design
+Build full-stack web & mobile apps with React, React Native, Node.js, and FastAPI
+	Explore NLP text similarity, RAG frameworks, and ML confidence calibration	Craft clean, user-first interfaces in Figma & Tailwind CSS
 
 
-🔬 Published & Upcoming Research
+🛠️ Toolbox
 
-📄 DineLine: A Comprehensive Digital Queue Management System for Modern Restaurant Operations
-International Journal of Computer Sciences and Engineering (IJCSE) • Vol. 14, No. 2, pp. 1–8 • Feb 2026
-Authors: G. Barman, N. Verma, G. Shahi, M. Haris • DOI: 10.26438/ijcse.v14i2.7264
-Engineered a multilingual, real-time restaurant queue system combining WhatsApp Business API, a PERN stack, and a RAG framework.
-📊 Confidence Calibration Study (Scopus-Indexed • In Publishing Phase)
-Investigating probability calibration, uncertainty estimation, and reliability analysis in machine learning systems.
+• Languages: Python JavaScript (ES6+) TypeScript SQL HTML5 CSS3
+• Web & Mobile: React React Native Vite Tailwind CSS Node.js Express FastAPI Streamlit
+• AI / NLP & Data: PyTorch Scikit-learn Sentence-BERT (SBERT) TF-IDF MongoDB PostgreSQL
+• Design & DevOps: Figma Git GitHub Android Studio Postman
 
-📡 Connect & Verify
+📚 Publications
 
-text
-LinkedIn  →  linkedin.com/in/gargi-barman-626788279
-ORCID     →  0009-0007-9770-917X
-Email     →  gargibarman03@gmail.com
-Use code with caution.
+1. DineLine: A Comprehensive Digital Queue Management System for Modern Restaurant Operations
+IJCSE, Vol. 14, No. 2, pp. 1–8 (Feb 2026) — G. Barman, N. Verma, G. Shahi, M. Haris
+DOI: 10.26438/ijcse.v14i2.7264
+2. Confidence Calibration Study
+Scopus-Indexed — Currently in publishing phase
+
+📬 Let's Connect
+
+• LinkedIn: linkedin.com/in/gargi-barman-626788279
+• ORCID: 0009-0007-9770-917X
+• Email: gargibarman03@gmail.com
