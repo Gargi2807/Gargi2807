@@ -11,37 +11,12 @@
         <animate attributeName="stop-color" values="#0f172a;#1e3a8a;#0f172a" dur="8s" repeatCount="indefinite" />
       </stop>
     </linearGradient>
-
-    <style>
-      .name {
-        font: 700 38px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        fill: #ffffff;
-        letter-spacing: 1px;
-      }
-      .sub {
-        font: 500 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        fill: #c7d2fe;
-      }
-      .role {
-        font: 600 15px "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
-        fill: #38bdf8;
-        opacity: 0;
-      }
-      .r1 { animation: cycle 9s infinite 0s; }
-      .r2 { animation: cycle 9s infinite 3s; }
-      .r3 { animation: cycle 9s infinite 6s; }
-
-      @keyframes cycle {
-        0%, 5%   { opacity: 0; transform: translateY(6px); }
-        10%, 28% { opacity: 1; transform: translateY(0px); }
-        33%, 100%{ opacity: 0; transform: translateY(-6px); }
-      }
-    </style>
   </defs>
 
+  <!-- Animated Gradient Background -->
   <rect width="850" height="190" rx="14" fill="url(#bgGrad)" />
 
-  <!-- Subtle animated floating accent circles -->
+  <!-- Subtle Floating Orbs -->
   <circle cx="90" cy="45" r="45" fill="#6366f1" opacity="0.15">
     <animate attributeName="cy" values="45;60;45" dur="5s" repeatCount="indefinite" />
   </circle>
@@ -49,12 +24,29 @@
     <animate attributeName="cy" values="145;125;145" dur="6s" repeatCount="indefinite" />
   </circle>
 
-  <!-- Main Text -->
-  <text x="425" y="75" text-anchor="middle" class="name">Gargi Barman</text>
-  <text x="425" y="108" text-anchor="middle" class="sub">M.Tech Computer Science &amp; Engineering</text>
+  <!-- Main Name & Title -->
+  <text x="425" y="75" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff" letter-spacing="1">
+    Gargi Barman
+  </text>
+  <text x="425" y="108" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#c7d2fe">
+    M.Tech Computer Science &amp; Engineering @ VIT
+  </text>
 
-  <!-- Animated Cycling Roles -->
-  <text x="425" y="148" text-anchor="middle" class="role r1">&gt; Full-Stack Web &amp; Mobile Developer_</text>
-  <text x="425" y="148" text-anchor="middle" class="role r2">&gt; Machine Learning &amp; NLP Researcher_</text>
-  <text x="425" y="148" text-anchor="middle" class="role r3">&gt; UI/UX Designer &amp; System Architect_</text>
+  <!-- Role 1 -->
+  <text x="425" y="148" text-anchor="middle" font-family="Consolas, Monaco, monospace" font-size="15" font-weight="600" fill="#38bdf8" opacity="0">
+    &gt; Full-Stack Web &amp; Mobile Developer_
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.05;0.28;0.33;1" dur="9s" repeatCount="indefinite" />
+  </text>
+
+  <!-- Role 2 -->
+  <text x="425" y="148" text-anchor="middle" font-family="Consolas, Monaco, monospace" font-size="15" font-weight="600" fill="#38bdf8" opacity="0">
+    &gt; Machine Learning &amp; NLP Researcher_
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.33;0.38;0.61;0.66;1" dur="9s" repeatCount="indefinite" />
+  </text>
+
+  <!-- Role 3 -->
+  <text x="425" y="148" text-anchor="middle" font-family="Consolas, Monaco, monospace" font-size="15" font-weight="600" fill="#38bdf8" opacity="0">
+    &gt; UI/UX Designer &amp; System Architect_
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.66;0.71;0.95;1" dur="9s" repeatCount="indefinite" />
+  </text>
 </svg>
