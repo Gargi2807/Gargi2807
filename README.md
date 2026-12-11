@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <div align="center">
-  <img src="https://vercel.app" width="100%" />
+  <img src="https://vercel.app" width="100%" alt="Header Banner" />
 </div>
 
 <!-- Animated Typing Subheader -->
@@ -35,7 +35,7 @@
 
 ---
 
-### 🛠️ Animated Tech Stack Icons
+### 🛠️ Tech Stack Icons
 
 <div align="center">
   <img src="https://skillicons.dev" alt="Tech Stack Icons" />
@@ -80,5 +80,5 @@
 
 <!-- Animated Wave Footer -->
 <div align="center">
-  <img src="https://vercel.app" width="100%" />
+  <img src="https://vercel.app" width="100%" alt="Footer Banner" />
 </div>
