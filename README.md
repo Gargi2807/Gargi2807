@@ -8,7 +8,7 @@
 ```json
 {
   "name": "Gargi Barman",
-  "role": "M.Tech Computer Science & Engineering ",
+  "role": "M.Tech Computer Science & Engineering student ",
   "focus": ["Full-Stack Engineering", "Machine Learning & NLP", "UI/UX Design"],
   "currently": "Building end-to-end applications & researching model reliability",
   "location": "India"
@@ -42,6 +42,6 @@
 
 ### 📡 Connect & Verify
 
-* **LinkedIn:** `https://linkedin.com`
-* **ORCID:** `https://orcid.org`
+* **LinkedIn:** `https://www.linkedin.com/in/gargi-barman-626788279/`
+* **ORCID:** `https://orcid.org/0009-0007-9770-917X `
 * **Email:** `gargibarman03@gmail.com`
