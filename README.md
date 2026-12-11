@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="./header.svg" width="100%" alt="Gargi Barman Animated Header" />
+  <img src="banner.jpg" width="100%" alt="Gargi Barman Banner" />
 </div>
+
 
 <br/>
 
